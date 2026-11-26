@@ -1,0 +1,27 @@
+id_cliente,nome,email,cidade,estado,data_cadastro
+1,Ana Souza,ana.souza@email.com,joinville,SC,2024-02-27
+2,Bruno Lima,bruno.lima@email.com,joinville,SC,2024-05-20
+3,Carla Mendes,carla.mendes@email.com, Londrina  ,PR,12-03-2024
+4,  Diego Alves ,diego.alves@email.com,curitiba,PR,12-12-2024
+5,Eduarda Rocha, EDUARDA.ROCHA@EMAIL.COM ,Florianópolis,SC,14-02-2024
+6,Felipe Costa,felipe.costa@email.com, campinas  ,sp,2024-01-17
+7,gabriela nunes,gabriela.nunes@email.com,curitiba,PR,2024-04-21
+8,  Henrique Dias ,henrique.dias@email.com,Florianópolis,SC,2024-11-04
+9,Isabela Martins,, Florianópolis  ,SC,11-04-2024
+10,João Pereira, JOÃO.PEREIRA@EMAIL.COM ,joinville,SC,25-12-2024
+11,Karina Lopes,karina.lopes@email.com,campinas,SP,22/04/2024
+12,  Lucas Ferreira ,lucas.ferreira@email.com, Florianópolis  ,sc,2024-05-22
+13,Mariana Gomes,mariana.gomes@email.com,Londrina,PR,23/12/2024
+14,nicolas ribeiro,nicolas.ribeiro@email.com,SÃO PAULO,SP,2024-05-22
+15,Olivia Castro, OLIVIA.CASTRO@EMAIL.COM , Londrina  ,PR,05/05/2025
+16,  Paulo Barbosa ,paulo.barbosa@email.com,curitiba,PR,17/02/2024
+17,Quésia Freitas,,curitiba,PR,02/07/2024
+18,Rafael Cardoso,rafael.cardoso@email.com, Florianópolis  ,sc,2024-05-15
+19,Sofia Teixeira,sofia.teixeira@email.com,joinville,SC,23-08-2024
+20,  Thiago Moreira , THIAGO.MOREIRA@EMAIL.COM ,curitiba,PR,13/05/2025
+21,ursula pinto,ursula.pinto@email.com, curitiba  ,PR,09/10/2024
+22,Vinicius Araujo,vinicius.araujo@email.com,joinville,SC,12/11/2024
+23,Wesley Campos,wesley.campos@email.com,Florianópolis,SC,08-04-2024
+24,  Yasmin Correia ,yasmin.correia@email.com, curitiba  ,pr,24-01-2024
+25,Zeca Monteiro, ZECA.MONTEIRO@EMAIL.COM ,Londrina,PR,30/01/2025
+3,Carla Mendes,carla.mendes@email.com,SÃO PAULO,SP,2024-02-10

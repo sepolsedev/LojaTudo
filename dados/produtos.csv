@@ -1,0 +1,13 @@
+id_produto,nome_produto,categoria,preco
+1,Notebook Inspiron 15,Informática,3899.90
+2,Mouse sem fio,informatica,79.90
+3,Teclado Mecânico,Informática ,"249,00"
+4, Smartphone Galaxy A55 ,Telefonia,2199.00
+5,Fone Bluetooth,telefonia,159.90
+6,Carregador Turbo,Telefonia,"89,90"
+7,Smart TV 50'',Eletrodomésticos,2599.00
+8, Air Fryer 4L ,eletrodomesticos,399.90
+9,Liquidificador,Eletrodomésticos,"189,90"
+10,Cadeira Gamer,Móveis,1199.00
+11,Mesa de Escritório,moveis,649.90
+12, Luminária LED ,Móveis,"99,90"
